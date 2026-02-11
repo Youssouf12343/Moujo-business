@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+}
+
+header {
+    background: #000;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img {
+    height: 200px;
+}
+
+}
+
+
+
+.logo span {
+    color: #c59d5f;
+}
+
+
+
+nav a {
+    color: #fff;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(to right, #000, #333);
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero .btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #c59d5f;
+    color: #000;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* BOUTIQUE */
+.boutique {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.produit {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.produit img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.prix {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    background: #25d366;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* CONTACT */
+.contact {
+    background: #111;
+    color: #fff;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    color: #aaa;
+    text-align: center;
+    padding: 15px;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: #fff;
+    font-size: 26px;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    nav {
+        margin-top: 10px;
+    }
+}
+/* HEADER CENTRÉ */
+.header-center {
+    background: #000;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    height: 90px;
+    width: auto;
+}
+
+.logo span {
+    color: #c59d5f;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.header-center nav {
+    margin-top: 15px;
+}
+
+.header-center nav a {
+    color: #fff;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 16px;
+}
